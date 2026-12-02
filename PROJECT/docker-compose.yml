@@ -1,0 +1,6 @@
+services:
+  web:
+    image: nginx:latest
+    container_name: web-container
+    ports:
+      - "9090:80"
